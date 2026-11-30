@@ -3,6 +3,18 @@
     "nome": "PCINTEGRACAOVARIAVEIS",
     "campos": [
       {
+        "nome": "VISIVELWIZARD",
+        "valor": "N"
+      },
+      {
+        "nome": "ORDENACAOWIZARD",
+        "valor": ""
+      },
+      {
+        "nome": "DESCRICAOPARAM",
+        "valor": ""
+      },
+      {
         "nome": "CHAVE",
         "valor": "{{CLIENT_JSON}}"
       },
