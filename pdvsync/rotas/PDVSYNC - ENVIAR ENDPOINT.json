@@ -51,26 +51,30 @@
         "nome": "LAYOUTTRANSFORMACAO",
         "valor": [
           {
+            "operation": "shift",
+            "spec": {
+              "success": {
+                "@": "success",
+                "true": {
+                  "#2": "status"
+                },
+                "false": {
+                  "#3": "status"
+                }
+              },
+              "message": "mensagem",
+              "errors": "errors",
+              "detailedMessage": "detailedMessage",
+              "data": "data",
+              "totalTime": "totalTime",
+              "numberOfRecords": "numberOfRecords"
+            }
+          },
+          {
             "operation": "default",
             "spec": {
-              "idInquilino": "{{ID_INQUILINO}}",
-              "metadata": {
-                "EndpointLimiteCredito": "/winthor/integracao/cliente/v1/limite-credito/pdvsync",
-                "EndpointPreVendaEnvio": "/winthor/varejo/matcon/v1/orders/pdvsync",
-                "EndpointCreditoConsumo": "/winthor/varejo/v1/credito-cliente",
-                "EndpointNotaSaidaEnvio": "/api/stock-vtex/v1/available/pdv-sync",
-                "EndpointCreditoConsulta": "/winthor/varejo/v1/credito-cliente/list",
-                "EndpointEstoqueConsulta": "/api/stock-vtex/v1/available/pdv-sync",
-                "EndpointIdentificadorPDV": "/winthor/varejo/matcon/v1/pdv/detalhepdv",
-                "EndpointNotaEntradaEnvio": "/winthor/varejo/matcon/v1/orders/pdvsync",
-                "EndpointPreVendaAtualiza": "/winthor/varejo/matcon/v1/orders/pdvsync",
-                "EndpointReservaEstoqueEnvio": "/winthor/varejo/matcon/v1/orders/pdvsync",
-                "EndpointLimiteCreditoDetalhe": "/winthor/integracao/cliente/v1/limite-credito/detalhado/pdvsync",
-                "EndpointFormasCondicoesCliente": "/winthor/integracao/cliente/v1/payments/pdvsync",
-                "EndpointPreVendaConsultaPedido": "/winthor/varejo/matcon/v1/orders/pdvsync/consulta",
-                "EndpointNotificaRetaguardaNovaLoja": null,
-                "EndpointPreVendaConsultaListaPedido": "/winthor/varejo/matcon/v1/orders/pdvsync/consulta"
-              }
+              "status": 3,
+              "mensagem": "API de Endpoints nao retornou mensagem. Consulte success, errors e detailedMessage."
             }
           }
         ]

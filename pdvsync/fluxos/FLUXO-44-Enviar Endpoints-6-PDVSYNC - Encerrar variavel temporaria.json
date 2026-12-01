@@ -12,7 +12,8 @@
 			},
 			{
 				"nome": "ORDEMEXECUCAO",
-				"valor": "4"
+				"valor": "6",
+				"valorAnterior": "4"
 			},
 			{
 				"nome": "IDROTASERVICO",
@@ -24,11 +25,11 @@
 			},
 			{
 				"nome": "ATIVO",
-				"valor": "S"
+				"valor": "N"
 			},
 			{
 				"nome": "IDDEPENDENTE",
-				"valor": ""
+				"valor": "WTA - Buscar Endpoints"
 			},
 			{
 				"nome": "DESCRICAO",

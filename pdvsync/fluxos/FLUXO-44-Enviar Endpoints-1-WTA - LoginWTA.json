@@ -12,19 +12,19 @@
 			},
 			{
 				"nome": "ORDEMEXECUCAO",
-				"valor": "2"
+				"valor": "1"
 			},
 			{
 				"nome": "IDROTASERVICO",
-				"valor": "PDVSYNC - Criar variavel temporaria"
+				"valor": "WTA - LoginWTA"
 			},
 			{
 				"nome": "IDINTEGRACAOCLASSEMETODO",
-				"valor": "CriaVariavelTemporaria"
+				"valor": "AutenticadorRefreshTokenApi"
 			},
 			{
 				"nome": "ATIVO",
-				"valor": "S"
+				"valor": "N"
 			},
 			{
 				"nome": "IDDEPENDENTE",

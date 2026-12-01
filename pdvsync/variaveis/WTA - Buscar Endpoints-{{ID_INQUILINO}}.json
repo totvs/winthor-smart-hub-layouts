@@ -8,7 +8,7 @@
 			},
 			{
 				"nome": "ID",
-				"valor": "PDVSYNC - Enviar Endpoints-{{ID_INQUILINO}}"
+				"valor": "WTA - Buscar Endpoints-{{ID_INQUILINO}}"
 			},
 			{
 				"nome": "CHAVE",
@@ -24,7 +24,7 @@
 			},
 			{
 				"nome": "IDROTASERVICO",
-				"valor": "PDVSYNC - Enviar Endpoints"
+				"valor": "WTA - Buscar Endpoints"
 			},
 			{
 				"nome": "VALOR",

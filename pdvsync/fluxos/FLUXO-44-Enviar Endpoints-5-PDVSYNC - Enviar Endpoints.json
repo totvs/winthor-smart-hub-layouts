@@ -12,23 +12,24 @@
 			},
 			{
 				"nome": "ORDEMEXECUCAO",
-				"valor": "1"
+				"valor": "5",
+				"valorAnterior": "3"
 			},
 			{
 				"nome": "IDROTASERVICO",
-				"valor": "PDVSYNC - RAC LoginPDVSync"
+				"valor": "PDVSYNC - Enviar Endpoints"
 			},
 			{
 				"nome": "IDINTEGRACAOCLASSEMETODO",
-				"valor": "AutenticadorRefreshTokenApi"
+				"valor": "EnvioIntegracaoStatusRecebido"
 			},
 			{
 				"nome": "ATIVO",
-				"valor": "S"
+				"valor": "N"
 			},
 			{
 				"nome": "IDDEPENDENTE",
-				"valor": ""
+				"valor": "WTA - Buscar Endpoints"
 			},
 			{
 				"nome": "DESCRICAO",
