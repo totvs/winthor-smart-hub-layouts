@@ -61,75 +61,8 @@
         "nome": "LAYOUTTRANSFORMACAO",
         "valor": [
           {
-            "operation": "modify-overwrite-beta",
-            "spec": {
-              "idInquilino": "=trim"
-            }
-          },
-          {
-            "operation": "shift",
-            "spec": {
-              "idInquilino": {
-                "": "descartado",
-                "null": "descartado",
-                "ADICIONAR_INQUILINO": "descartado",
-                "{{ID_INQUILINO}}": "descartado",
-                "*": {
-                  "@(2,idInquilino)": "candidato.idInquilino",
-                  "@(2,metadata)": "candidato.metadata"
-                }
-              }
-            }
-          },
-          {
-            "operation": "shift",
-            "spec": {
-              "candidato": {
-                "idInquilino": "candidato.idInquilino",
-                "metadata": {
-                  "EndpointCreditoConsulta|EndpointCreditoConsumo|EndpointEstoqueConsulta|EndpointConsultaTitulo|EndpointPreVendaConsultaPedido|EndpointPreVendaEnvio|EndpointPreVendaConsultaListaPedido|EndpointPreVendaAtualiza|EndpointNotaSaidaEnvio|EndpointNotaEntradaEnvio|EndpointReservaEstoqueEnvio|EndpointTransferenciaProdutoFilial|EndpointLimiteCredito|EndpointLimiteCreditoDetalhe|EndpointBaixaTitulo|EndpointConsultaTributos|EndpointCliente|EndpointIdentificadorPDV|EndpointFormasCondicoesCliente|EndpointCargaDados|EndpointNotificaRetaguardaNovaLoja": {
-                    "/*": {
-                      "@1": "candidato.metadata.&2"
-                    }
-                  }
-                }
-              }
-            }
-          },
-          {
-            "operation": "shift",
-            "spec": {
-              "candidato": {
-                "metadata": {
-                  "@": "valido.metadata",
-                  "@(1,idInquilino)": "valido.idInquilino"
-                }
-              }
-            }
-          },
-          {
             "operation": "default",
-            "spec": {
-              "falha": {
-                "status": 3,
-                "mensagem": "Inquilino ausente ou nao configurado, ou metadata sem endpoints validos."
-              }
-            }
-          },
-          {
-            "operation": "modify-default-beta",
-            "spec": {
-              "resultado": [
-                "@(1,valido)",
-                "@(1,falha)"
-              ]
-            }
-          },
-          {
-            "operation": "shift",
-            "spec": {
-              "resultado": ""
-            }
+            "spec": {}
           }
         ]
       },
