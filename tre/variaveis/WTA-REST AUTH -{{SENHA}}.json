@@ -3,6 +3,18 @@
     "nome": "PCINTEGRACAOVARIAVEIS",
     "campos": [
       {
+        "nome": "VISIVELWIZARD",
+        "valor": "S"
+      },
+      {
+        "nome": "ORDENACAOWIZARD",
+        "valor": "2"
+      },
+      {
+        "nome": "DESCRICAOPARAM",
+        "valor": "Senha desse usuário na API REST do WTA"
+      },
+      {
         "nome": "CHAVE",
         "valor": "{{SENHA}}"
       },

@@ -3,6 +3,18 @@
       "nome":"PCINTEGRACAOVARIAVEIS",
       "campos":[
          {
+            "nome":"VISIVELWIZARD",
+            "valor":"S"
+         },
+         {
+            "nome":"ORDENACAOWIZARD",
+            "valor":"3"
+         },
+         {
+            "nome":"DESCRICAOPARAM",
+            "valor":"Usuário de autenticação no SOAP da TRE"
+         },
+         {
             "nome":"CHAVE",
             "valor":"{{USERNAME}}"
          },
