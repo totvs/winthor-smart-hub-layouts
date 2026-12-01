@@ -61,6 +61,17 @@
         "nome": "LAYOUTTRANSFORMACAO",
         "valor": [
           {
+            "operation": "shift",
+            "spec": {
+              "0": {
+                "idInquilino": "idInquilino",
+                "metadata": "metadata"
+              },
+              "idInquilino": "idInquilino",
+              "metadata": "metadata"
+            }
+          },
+          {
             "operation": "modify-overwrite-beta",
             "spec": {
               "idInquilino": "=trim"
