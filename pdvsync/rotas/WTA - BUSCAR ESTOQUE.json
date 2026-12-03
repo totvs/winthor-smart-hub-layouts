@@ -98,7 +98,7 @@
 									"batchStock": {
 										"*": {
 											"idRetaguardaLote": "=concat('', @(3,id_retaguarda))",
-											"idRetaguardaProduto": "=concat('', @(3,productId))"
+											"idRetaguardaProdutoLote": "=concat(@(1,batchNumber),'-', @(3,productId))"
 										}
 									}
 
@@ -123,12 +123,13 @@
 									"batchStock": {
 										"*": {
 											"situation": "items[&3].produtoLote[&1].situacao",
+											"manufacturingDate": "items[&3].produtoLote[&1].dataFabricacao",
 											"quantity": "items[&3].produtoLote[&1].quantidade",
 											"batchNumber": "items[&3].produtoLote[&1].identificacaoLote",
 											"id_retaguarda": "items[&3].produtoLote[&1].estoqueIdRetaguarda",
 											"expirationDate": "items[&3].produtoLote[&1].dataValidade",
 											"idRetaguardaLote": "items[&3].produtoLote[&1].estoqueIdRetaguarda",
-											"idRetaguardaProduto": "items[&3].produtoLote[&1].idRetaguarda"
+											"idRetaguardaProdutoLote": "items[&3].produtoLote[&1].idRetaguarda"
 										}
 									}
 								}
