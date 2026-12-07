@@ -117,7 +117,7 @@
 		},
 		{
 			"nome": "{{URL_ENVIAR_CLIENTE}}",
-			"valor": "https://pdvsync-core-cliente-qa-ywc7q7nxya-uc.a.run.app/api/retaguarda/v3/clientes",
+			"valor": "https://pdvsync-core-cliente-qa-ywc7q7nxya-uc.a.run.app/api/retaguarda/v3/dadosdinamicos/down/0/2",
 			"descricao": "PDV - SYN - Clientes",
 			"rota": "PDVSYNC - Salvar Clientes"
 		},
