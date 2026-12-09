@@ -42,6 +42,10 @@
                   "value": "{{PAGE}}"
                 },
                 {
+                  "key": "dataUltimaAlteracao",
+                  "value": "{{LAST_CHANGE}}"
+                },
+                {
                   "key": "pageSize",
                   "value": "{{PAGE_SIZE}}"
                 }
@@ -58,7 +62,7 @@
             "operation": "modify-overwrite-beta",
             "spec": {
               "*": {
-                "idExterno": "=concat('col-ent-clidpr-',@(1,documentoIdentificacao.numero), '-', @(1,dataConsulta))"
+                "idExterno": "=concat('col-ent-clidpr-',@(1,documentoIdentificacao.numero), '-', @(1,dataUltimaAlteracao))"
               }
             }
           },
