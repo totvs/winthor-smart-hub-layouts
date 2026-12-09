@@ -42,6 +42,10 @@
                   "value": "{{PAGE}}"
                 },
                 {
+                  "key": "dataUltimaAlteracao",
+                  "value": "{{LAST_CHANGE}}"
+                },
+                {
                   "key": "pageSize",
                   "value": "{{PAGE_SIZE}}"
                 }
@@ -58,7 +62,7 @@
             "operation": "modify-overwrite-beta",
             "spec": {
               "*": {
-                "idExterno": "=concat('colent-codcli-codend-',@(1,codCli),'|',@(1,codEndEntCli),'-',@(1,dataConsulta))"
+                "idExterno": "=concat('colent-codcli-codend-',@(1,codCli),'|',@(1,codEndEntCli),'-',@(1,dataUltimaAlteracao))"
               }
             }
           },
