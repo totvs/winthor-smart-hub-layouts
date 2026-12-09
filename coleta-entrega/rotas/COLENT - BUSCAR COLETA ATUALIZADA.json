@@ -59,7 +59,7 @@
           {
             "operation": "modify-overwrite-beta",
             "spec": {
-              "idExterno": "=concat('coleta-entrega-col-atualizada-',@(1,id))"
+              "idExterno": "=concat('coleta-entrega-col-atualizada-',@(1,id),'-',@(1,dataSituacao))"
             }
           },
           {
