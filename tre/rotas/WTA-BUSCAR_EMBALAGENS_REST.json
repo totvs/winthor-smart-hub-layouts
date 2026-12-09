@@ -48,6 +48,10 @@
                 {
                   "key": "dataUltimaAlteracao",
                   "value": "{{LAST_CHANGE}}"
+                },
+                {
+                  "key": "tipocategoriatre",
+                  "value": "{{TIPO_CATEGORIA_TRE}}"
                 }
               ],
               "host": [

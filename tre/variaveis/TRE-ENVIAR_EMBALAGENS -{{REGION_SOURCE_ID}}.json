@@ -3,6 +3,18 @@
     "nome": "PCINTEGRACAOVARIAVEIS",
     "campos": [
       {
+        "nome": "VISIVELWIZARD",
+        "valor": "S"
+      },
+      {
+        "nome": "ORDENACAOWIZARD",
+        "valor": "10"
+      },
+      {
+        "nome": "DESCRICAOPARAM",
+        "valor": "Identificador da região/origem (source) cadastrada na TRE"
+      },
+      {
         "nome": "CHAVE",
         "valor": "{{REGION_SOURCE_ID}}"
       },
