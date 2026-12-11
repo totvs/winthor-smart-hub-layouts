@@ -243,6 +243,8 @@
                                         "codigoCategoria": "items.[&2].IdRetaguardaCategoria",
                                         "codigoSubCategoria": "items.[&2].IdRetaguardaSubCategoria",
                                         "codigoMarca": "items.[&2].IdRetaguardaMarca",
+                                        "codigoAnp": "items.[&2].codigoAnp",
+                                        "descricaoAnp": "items.[&2].descricaoAnp",
                                         "quantidadeMinimaAtacado": {
                                             "valor": "items.[&3].quantidadeValorAtacado"
                                         },
@@ -352,6 +354,7 @@
                         "spec": {
                             "items": {
                                 "*": {
+                                    "codigoAnp": "=toString",
                                     "produtoEmbalagens": {
                                         "*": {
                                             "situacao": "=toInteger"
