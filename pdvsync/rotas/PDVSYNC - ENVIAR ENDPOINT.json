@@ -1,0 +1,104 @@
+{
+  "tabela": {
+    "nome": "PCINTEGRACAOROTASERVICO",
+    "campos": [
+      {
+        "nome": "SOMENTEATUALIZARINTEGRACAOCORE",
+        "valor": "N"
+      },
+      {
+        "nome": "ID",
+        "valor": "PDVSYNC - Enviar Endpoints"
+      },
+      {
+        "nome": "IDEMPRESAAPI",
+        "valor": "PDVSYNC"
+      },
+      {
+        "nome": "SERVICO",
+        "valor": "PDVSYNC - Enviar Endpoints"
+      },
+      {
+        "nome": "LAYOUTCOMUNICACAO",
+        "valor": {
+          "name": "PDVSYNC - Enviar Endpoints",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{TOKEN}}"
+              },
+              {
+                "key": "Accept",
+                "value": "*/*"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{URL_ENVIAR_METADADOS}}",
+              "query": []
+            },
+            "bodyraw": "{{CLIENT_JSON}}"
+          },
+          "response": []
+        }
+      },
+      {
+        "nome": "LAYOUTTRANSFORMACAO",
+        "valor": [
+          {
+            "operation": "shift",
+            "spec": {
+              "success": {
+                "@": "success",
+                "true": {
+                  "#2": "status"
+                },
+                "false": {
+                  "#3": "status"
+                }
+              },
+              "message": "mensagem",
+              "errors": "errors",
+              "detailedMessage": "detailedMessage",
+              "data": "data",
+              "totalTime": "totalTime",
+              "numberOfRecords": "numberOfRecords"
+            }
+          },
+          {
+            "operation": "default",
+            "spec": {
+              "status": 3,
+              "mensagem": "API de Endpoints nao retornou mensagem. Consulte success, errors e detailedMessage."
+            }
+          }
+        ]
+      },
+      {
+        "nome": "ATIVO",
+        "valor": "S"
+      },
+      {
+        "nome": "AUTENTICADOR",
+        "valor": "N"
+      },
+      {
+        "nome": "DATASINCRONISMO",
+        "valor": ""
+      },
+      {
+        "nome": "REFRESHTOKEN",
+        "valor": ""
+      },
+      {
+        "nome": "TIPOPROCESSO",
+        "valor": "ENVIAR"
+      }
+    ]
+  }
+}
