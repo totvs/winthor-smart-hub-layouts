@@ -98,8 +98,7 @@
 									"batchStock": {
 										"*": {
 											"idRetaguardaLote": "=concat('', @(3,id_retaguarda))",
-											"idRetaguardaProdutoLote": "=concat(@(3,productCode),'-', @(1,batchNumber))"
-										}
+											"idRetaguardaProdutoLote": "=concat(@(3,productCode),'-', @(1,batchNumber), '-', @(3,warehouseBranchId))"										}
 									}
 
 								}
