@@ -58,9 +58,16 @@
         "nome": "LAYOUTTRANSFORMACAO",
         "valor": [
           {
-            "operation": "default",
+            "operation": "modify-overwrite-beta",
             "spec": {
-              "status": 2
+              "idExterno": "=concat('coleta-entrega-cliente-alterado-',@(1,id),'-','{{SYSDATE}}')"
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "idExterno": "idExterno",
+              "id": "idCliente"
             }
           }
         ]
@@ -71,7 +78,7 @@
       },
       {
         "nome": "TIPOPROCESSO",
-        "valor": ""
+        "valor": "BUSCAR"
       },
       {
         "nome": "AUTENTICADOR",
