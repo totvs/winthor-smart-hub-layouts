@@ -48,6 +48,10 @@
                 {
                   "key": "dataUltimaAlteracao",
                   "value": "{{LAST_CHANGE}}"
+                },
+                {
+                  "key": "ENVIARCLASSIFICACAOROTA",
+                  "value": "{{ENVIAR_CLASSIFICACAO_ROTA}}"
                 }
               ]
             }
@@ -99,6 +103,12 @@
                   "siglaPais": "data.[\u00261].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:addressCountryAcronym",
                   "idLocalidade": "data.[\u00261].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:identifier",
                   "tipoEndereco": "data.[\u00261].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:logisticRoleId",
+                  "classificacaoRota": {
+                    "*": {
+                      "#CLASSIFICACAOROTA": "data.[\u00263].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:classifications.tns:classification.tns:type",
+                      "$": "data.[\u00263].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:classifications.tns:classification.tns:value"
+                    }
+                  },
                   "#{{REGION_SOURCE_ID}}": "data.[\u00261].soapenv:Body.tns:createLocalities.tns:localities.tns:locality.tns:regionSourceId",
                   "#http://schemas.xmlsoap.org/soap/envelope/": "data.[\u00261].-xmlns:soapenv",
                   "#http://www.neolog.com.br/cpl/acquisition/locality/": "data.[\u00261].-xmlns:tns"
