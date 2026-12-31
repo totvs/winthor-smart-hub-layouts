@@ -242,6 +242,15 @@
 											"@(2,clienteConsumidor)": "items[&3][1].clienteConsumidor",
 											"@(2,utilizaLimiteCredito)": "items[&3][1].utilizaLimiteCredito",
 											"@(2,permiteVendaClienteBloqueado)": "items[&3][1].permiteVendaClienteBloqueado",
+											"@(2,formaPagtoModeloFiscal)": {
+												"*": {
+													"modeloFiscal": "items[&5][1].formaPagtoModeloFiscal[&1].modeloFiscal",
+													"codigoFiscal": "items[&5][1].formaPagtoModeloFiscal[&1].codigoFiscal",
+													"descricaoFiscal": "items[&5][1].formaPagtoModeloFiscal[&1].descricaoFiscal",
+													"situacao": "items[&5][1].formaPagtoModeloFiscal[&1].situacao",
+													"idRetaguarda": "items[&5][1].formaPagtoModeloFiscal[&1].idRetaguarda"
+												}
+											},
 											"@(2,formasPagtoOperadoras)": {
 												"*": {
 													"situacao": "items[&5][1].formasPagtoOperadoras[&1].situacao",
@@ -307,6 +316,11 @@
 									"idRetaguarda": "=concat(@(1,idRetaguarda),'-POS')",
 									"idExterno": "=concat(@(1,idExterno),'-POS')",
 									"descricao": "=concat(@(1,descricao),' - POS')",
+									"formaPagtoModeloFiscal": {
+										"*": {
+											"idRetaguarda": "=concat(@(1,idRetaguarda),'-POS')"
+										}
+									},
 									"formasPagtoOperadoras": {
 										"*": {
 											"idRetaguarda": "=concat(@(1,idRetaguarda),'-POS')",
